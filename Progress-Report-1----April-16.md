@@ -5,3 +5,7 @@ As for problems, the colors for our website have caused us some issues because s
 A highlight of our website is that all but one of our pages are working (the Connections page just needs to finish being created and implemented completely into our website). I also checked out our website on my iPhone, and it seems to format nicely in order to view it on a smaller screen. 
 
 That's all to report for now! :)
+
+***
+
+Thanks for the report, group 5! Any problems you need help overcoming? You know just to ask!--wph
