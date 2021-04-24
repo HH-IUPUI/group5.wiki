@@ -6,3 +6,5 @@ We had a problem with uploaded code overriding each other’s pages. But we reac
 
 Highlight or share. 
 We reviewed other team’s pages for ideas. It was fun to look at the pages in shared view and talk about what we pulled together for last minute ideas. 
+
+We basically finished the project. We still have small changes to do. We added the fifth page to the web site. The page would be “final project delivery”. It would contain PP presentation and video. It would be a challenge to make PP slides to adjust to screens. But we will try it during the next week. Also we created “scroll up to the top” button so that when a user scrolling down and wants to go up, he would press a button “Top”. However, it would be perfect to make menu (hamburger sign) to be sticky and to be visible always so the user could always change the page. That we can also try to do during the next week.
