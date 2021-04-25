@@ -11,4 +11,4 @@ We basically finished the project. We still have small changes to do. We added t
 We started on PP as well. We still need to accomplish all the small features and do the video.
 
 ***
-Thanks for the report, Group 5. I have been happy with your cooperation and effort. Things are coming along. It looks like you are solving the PP responsive issue.
+Thanks for the report, Group 5. I have been happy with your cooperation and effort. Things are coming along. It looks like you are solving the PP responsive issue. -- William
