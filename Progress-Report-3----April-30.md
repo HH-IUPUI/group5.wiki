@@ -6,3 +6,6 @@ We have gone through other students' website and discussed what we liked.
 Thank you William for such a great course! We enjoyed and always came back to the course assignments and especially project with lots of enthusiasm. You are a great teacher &#9829; 
 
 br, group 5 
+
+***
+Thanks group 5! It has been wonderful being able to work with you -- and I regret our time is so short. --wph
